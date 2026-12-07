@@ -6,7 +6,7 @@
   <title>Malya — A Women's Health Companion</title>
   <meta name="description" content="Malya meets you wherever you are — cycle tracking, trying to conceive, pregnancy, postpartum, or loss. Your body, your journey. We walk alongside you." />
 
-  <!-- Open Graph -->
+  
   <meta property="og:title" content="Malya — A Women's Health Companion" />
   <meta property="og:description" content="Your body, your journey. We walk alongside you." />
   <meta property="og:type" content="website" />
@@ -21,7 +21,6 @@
 
     :root {
       --navy:       #0A1628;
-      --navy-mid:   #122038;
       --navy-card:  #152236;
       --gold:       #C9963A;
       --gold-light: #D4A853;
@@ -42,21 +41,21 @@
       overflow-x: hidden;
     }
 
-    /* ── Layout ── */
+    
     .page {
       max-width: 480px;
       margin: 0 auto;
       padding: 0 28px;
     }
 
-    /* ── Header ── */
+    
     header {
       padding-top: 72px;
       padding-bottom: 64px;
       text-align: center;
     }
 
-    /* ── SVG Mark ── */
+    
     .mark-wrap {
       display: inline-flex;
       align-items: center;
@@ -64,7 +63,7 @@
       margin-bottom: 32px;
     }
 
-    /* ── Eyebrow ── */
+    
     .eyebrow {
       font-family: var(--sans);
       font-size: 10px;
@@ -75,7 +74,7 @@
       margin-bottom: 14px;
     }
 
-    /* ── Wordmark ── */
+    
     h1 {
       font-family: var(--serif);
       font-weight: 300;
@@ -86,13 +85,13 @@
       margin-bottom: 8px;
     }
 
-    /* ── Ornament ── */
+    
     .ornament {
       margin: 18px auto 24px;
       display: block;
     }
 
-    /* ── Tagline ── */
+    
     .tagline {
       font-style: italic;
       font-weight: 300;
@@ -103,20 +102,11 @@
       margin: 0 auto 40px;
     }
 
-    /* ── App Store button ── */
+    
     .app-store-btn {
       display: inline-block;
       margin-bottom: 8px;
     }
-
-    .app-store-btn img {
-      height: 52px;
-      width: auto;
-      opacity: 0.95;
-      transition: opacity 0.2s;
-    }
-
-    .app-store-btn:hover img { opacity: 1; }
 
     .coming-soon {
       font-family: var(--sans);
@@ -127,7 +117,7 @@
       margin-top: 8px;
     }
 
-    /* ── Divider ── */
+    
     .hair {
       width: 100%;
       height: 1px;
@@ -135,7 +125,7 @@
       margin: 0;
     }
 
-    /* ── Promise rows ── */
+    
     .promises {
       padding: 48px 0;
     }
@@ -181,7 +171,7 @@
       color: var(--muted);
     }
 
-    /* ── Modes section ── */
+    
     .modes {
       padding: 48px 0;
     }
@@ -252,7 +242,7 @@
       line-height: 1.5;
     }
 
-    /* ── Quote ── */
+    
     .quote-block {
       padding: 56px 0;
       text-align: center;
@@ -276,7 +266,7 @@
       color: var(--muted);
     }
 
-    /* ── Footer ── */
+    
     footer {
       border-top: 1px solid var(--hair);
       padding: 32px 0 48px;
@@ -308,7 +298,7 @@
 
     .footer-links a:hover { color: var(--gold); }
 
-    /* ── Responsive ── */
+    
     @media (max-width: 400px) {
       header { padding-top: 48px; }
       h1 { font-size: 60px; }
@@ -319,9 +309,9 @@
 <body>
 <div class="page">
 
-  <!-- ── Header ── -->
+  
   <header>
-    <!-- Wheat mark SVG -->
+    
     <div class="mark-wrap">
       <svg width="80" height="80" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="44" cy="44" r="42" stroke="#C9963A" stroke-width="0.7" opacity="0.35"/>
@@ -340,7 +330,7 @@
     <p class="eyebrow">маля · a companion</p>
     <h1>Malya</h1>
 
-    <!-- Wheat ornament -->
+    
     <svg class="ornament" width="80" height="14" viewBox="0 0 80 14" fill="none" xmlns="http://www.w3.org/2000/svg">
       <line x1="0" y1="7" x2="32" y2="7" stroke="#C9963A" stroke-width="0.6" opacity="0.4"/>
       <ellipse cx="40" cy="4" rx="1.4" ry="2.8" fill="#C9963A" opacity="0.7"/>
@@ -352,13 +342,13 @@
 
     <p class="tagline">Your body, your journey.<br>We walk alongside you.</p>
 
-    <!-- App Store CTA -->
+    
     <a class="app-store-btn" href="https://apps.apple.com/us/app/id6790626185" aria-label="Download Malya on the App Store">
       <svg height="52" viewBox="0 0 156 52" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect x="0.5" y="0.5" width="155" height="51" rx="7.5" fill="#0A1628" stroke="rgba(240,234,224,0.3)"/>
         <text x="50" y="19" font-family="Inter Tight, -apple-system, sans-serif" font-size="10" fill="rgba(240,234,224,0.6)" letter-spacing="0.5">Download on the</text>
         <text x="50" y="37" font-family="Inter Tight, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#F0EAE0" letter-spacing="-0.3">App Store</text>
-        <!-- Apple logo approximation -->
+        
         <path d="M28 16.5 C28 14.5 29.5 13.2 31 13 C31.1 14.8 29.8 16 28.5 16.3 M34.5 26.5 C34.5 23.5 36.8 22.3 36.9 22.2 C35.7 20.4 33.8 20.2 33.1 20.2 C31.4 20 29.8 21.2 28.9 21.2 C28 21.2 26.6 20.2 25.2 20.2 C23.3 20.3 21.5 21.4 20.5 23.1 C18.5 26.6 20 31.7 21.9 34.5 C22.9 35.9 24 37.4 25.5 37.4 C26.9 37.3 27.5 36.5 29.1 36.5 C30.7 36.5 31.3 37.4 32.8 37.3 C34.3 37.3 35.3 35.9 36.3 34.5 C37 33.5 37.5 32.3 37.8 31.1 C34.8 29.9 34.5 26.5 34.5 26.5Z" fill="#F0EAE0" opacity="0.85"/>
       </svg>
     </a>
@@ -367,7 +357,7 @@
 
   <div class="hair"></div>
 
-  <!-- ── Promises ── -->
+  
   <section class="promises">
     <p class="promise-label">Our commitments</p>
 
@@ -412,7 +402,7 @@
 
   <div class="hair"></div>
 
-  <!-- ── Modes ── -->
+  
   <section class="modes">
     <p class="modes-label">Designed for your journey</p>
     <p class="modes-title">Wherever you are, <em>Malya adapts</em> to meet you there.</p>
@@ -458,13 +448,13 @@
 
   <div class="hair"></div>
 
-  <!-- ── Quote ── -->
+  
   <section class="quote-block">
     <p class="quote-text">"Health apps shouldn't force you into a single narrative. Life changes — and Malya changes with you."</p>
     <p class="quote-attr">маля · a companion</p>
   </section>
 
-  <!-- ── Footer ── -->
+  
   <footer>
     <span class="footer-brand">© 2026 Malya</span>
     <nav class="footer-links">
