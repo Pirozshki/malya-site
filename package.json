@@ -1,0 +1,11 @@
+{
+  "name": "malya-site",
+  "private": true,
+  "scripts": {
+    "check:a11y": "node .github/scripts/check-a11y.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.3",
+    "puppeteer-core": "^24.2.0"
+  }
+}
